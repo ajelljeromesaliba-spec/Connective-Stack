@@ -196,3 +196,8 @@ body:has(.portfolio-main)::before{
 .portfolio-main .frost-hero h1 em{background:linear-gradient(115deg,#f1e5ff,#cba8f5 48%,#e184ed);background-clip:text;-webkit-background-clip:text;-webkit-text-fill-color:transparent}
 .portfolio-main :is(.button-primary,.button-light,.inquiry-submit),.portfolio-header .nav-cta,.seo-actions .primary,.seo-head .seo-pill,.ghl-nav-cta,.ghl-detail-cta a{background:linear-gradient(120deg,#e7c8ff,#ca96eb 55%,#d580dc)!important;border-color:#e6c1fa!important;color:#210f35!important}
 @media(max-width:600px){.portfolio-header .brand img{width:clamp(150px,51vw,205px)}}
+
+/* ConnectiveStack OS entry points */
+.portfolio-header .nav-signin{font-size:13px;font-weight:600;color:inherit;opacity:.85;padding:10px 12px;white-space:nowrap;text-decoration:none}
+.portfolio-header .nav-signin:hover,.portfolio-header .nav-signin:focus-visible{opacity:1;text-decoration:underline}
+.frost-os-note{margin:12px 0 0;font-size:14px;opacity:.85}.frost-os-note a{color:inherit;text-decoration:underline;text-underline-offset:3px}
