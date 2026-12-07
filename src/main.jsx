@@ -267,6 +267,9 @@ function ServiceModal({ service, onClose }) {
 }
 
 const CALENDAR_URL = 'https://calendly.com/ajell-saliba-connectivestack/30min'
+// ConnectiveStack OS (the product): sign-in and self-service sign-up live in the app.
+const APP_SIGNIN_URL = 'https://app.connectivestack.com/'
+const APP_SIGNUP_URL = 'https://app.connectivestack.com/#signup'
 const offerTicker = [
   'Websites & landing pages',
   'CRM & GHL systems',
@@ -608,6 +611,7 @@ function App() {
             <a href="/seo-guides" onClick={closeMenu}>Guides</a>
             <a href="https://ajellsaliba.services/" target="_blank" rel="noopener noreferrer" onClick={closeMenu} aria-label="About Ajell, open personal portfolio in a new tab">About</a>
           </div>
+          <a className="nav-signin" href={APP_SIGNIN_URL} onClick={closeMenu}>Sign in</a>
           <a className="nav-cta" href={CALENDAR_URL} target="_blank" rel="noreferrer" onClick={closeMenu}>Book a system review <Arrow /></a>
         </nav>
       </header>
@@ -620,8 +624,9 @@ function App() {
             <p className="frost-lead">We connect websites, CRM and AI into systems that capture inquiries, route them to the right owner and keep follow-up moving.</p>
             <div className="frost-actions">
               <a href={CALENDAR_URL} target="_blank" rel="noreferrer" className="button button-primary">Book a system review <Arrow /></a>
-              <a href="#live-examples" className="button button-secondary">Explore live demos <Arrow /></a>
+              <a href={APP_SIGNUP_URL} className="button button-secondary">Create an account <Arrow /></a>
             </div>
+            <p className="frost-os-note">Already a customer? <a href={APP_SIGNIN_URL}>Sign in to ConnectiveStack OS</a> · <a href="#live-examples">Explore live demos</a></p>
             <p className="frost-brand-note"><Check/> Founder-led engineering <span aria-hidden="true">·</span> Verified handoff</p>
           </div>
           <SystemPreview />
